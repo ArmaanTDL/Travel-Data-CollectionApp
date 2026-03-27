@@ -1,8 +1,10 @@
 # 🗺️ TripSnap
 
+
 A modern mobile-first travel data collection application built for NATPAC (National Transportation Planning and Research Centre) to replace traditional manual household surveys with automated trip tracking.
 
-![TripSnap Banner](https://images.unsplash.com/photo-1687580712698-7a6d7f9d9d49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1200)
+<img width="1512" height="825" alt="Screenshot 2026-03-27 at 4 54 04 PM" src="https://github.com/user-attachments/assets/e211af93-76eb-4344-9acd-d357a91de739" />
+
 
 ## 📋 Overview
 
@@ -255,8 +257,7 @@ This project is developed for NATPAC (National Transportation Planning and Resea
 
 For questions or issues:
 - Open an issue on GitHub
-- Contact: demo@tripsnap.app
-- Documentation: [Link to docs]
+
 
 ## 🌟 Show Your Support
 
